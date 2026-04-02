@@ -1,0 +1,1 @@
+prompt("what is you name")
